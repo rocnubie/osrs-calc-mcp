@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rocnubie/osrs-calc-mcp",
+  "title": "OSRS Calc MCP",
+  "description": "OSRS Calculator plans XP, actions, hours, and time to a target level across skills, with combat",
+  "version": "0.1.0",
+  "websiteUrl": "https://osrs-calc.com",
+  "repository": {
+    "url": "https://github.com/rocnubie/osrs-calc-mcp",
+    "source": "github"
+  }
+}
