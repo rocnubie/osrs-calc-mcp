@@ -2,6 +2,8 @@
 
 > OSRS Calculator - XP, Goals and Time to 99 | OSRS Calc
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rocnubie-osrs-calc-mcp-65252ab8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rocnubie-osrs-calc-mcp-65252ab8)
+
 [![MCP Badge](https://lobehub.com/badge/mcp/rocnubie-osrs-calc-mcp)](https://lobehub.com/mcp/rocnubie-osrs-calc-mcp)
 [![Stdio Transport](https://img.shields.io/badge/transport-stdio-6e6e6e)](https://modelcontextprotocol.io/specification)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-339933?logo=node.js&logoColor=white)](https://nodejs.org)
